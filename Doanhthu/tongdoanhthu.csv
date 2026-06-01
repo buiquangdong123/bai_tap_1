@@ -1,0 +1,12 @@
+cat > doanhthu.csv << EOF
+2025-06-01,Nguyen Van A,Laptop,15000000
+2025-06-02,Tran Thi B,Chuot,300000
+2025-06-03,Le Van C,Ban phim,800000
+2025-06-04,Pham Van D,Man hinh,4500000
+2025-06-05,Hoang Thi E,Tai nghe,1200000
+EOF
+2025-06-06,Nguyen Van F,May in,2500000
+2025-06-07,Tran Van G,USB,250000
+2025-06-08,Le Thi H,SSD,1800000
+2025-06-09,Pham Van I,RAM,1200000
+2025-06-10,Hoang Van K,Webcam,900000

@@ -1,0 +1,2 @@
+cat > doanhthu.csv << EOF
+2025-06-01,Nguyen Van A,Laptop,15000000
